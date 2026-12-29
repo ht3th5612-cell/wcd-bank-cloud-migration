@@ -30,7 +30,7 @@ wcd-bank-cloud-migration/
 
 What the `hello` job does on `ubuntu-latest`:
 
-1. **Check out repository** – downloads the repository contents onto the runner with `actions/checkout@v4`.
+1. **Check out repository** – downloads the repository contents onto the runner with `actions/checkout@v7`.
 2. **Greet from GitHub Actions** – prints a hello message together with the repository, branch and actor details.
 3. **Show repository contents** – lists the files in the workspace.
 4. **Write workflow summary** – adds a short run summary to the job's **Summary** page.
